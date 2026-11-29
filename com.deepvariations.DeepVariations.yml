@@ -38,6 +38,6 @@ modules:
     sources:
       - type: file
         dest-filename: deepvariations.deb
-        url: https://deepvariations.com/updates/flathub/1.2.1/DeepVariations_1.2.1_amd64.deb
-        sha256: 86cc86523d8038d0b2392bd18251a1d6b717198a8523fe0b971a63883867fc5a
+        url: https://deepvariations.com/updates/flathub/1.2.2/DeepVariations_1.2.2_amd64.deb
+        sha256: 561afa6ebcb14619395b6f79c45d1d4dbd7845b8bb09b928a514d02ffadef6f7
         only-arches: [x86_64]
